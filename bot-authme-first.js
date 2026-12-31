@@ -17,10 +17,11 @@ const config = {
   serverCommands: {
     enabled: true,
     joinServer: '/server spawnforest', // Command to join specific server AFTER AuthMe
-    delay: 5000 // Wait 3 seconds after AuthMe before sending server command
+    delay: 30000 // Wait 3 seconds after AuthMe before sending server command
   },
   features: {
     autoReconnect: {
+      joinServer: '/server spawnforest', // Command to join specific server AFTER AuthMe
       delay: 30000
     },
     movement: {
