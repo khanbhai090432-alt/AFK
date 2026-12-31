@@ -77,7 +77,7 @@ Edit the bot-authme-first.js file with your own settings:
   },
   "serverCommands": {
     "enabled": true,
-    "joinServer": "/server survival",
+    "joinServer": "/server spawnforest",
     "delay": 3000
   },
   "features": {
