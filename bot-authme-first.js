@@ -68,7 +68,7 @@ function scheduleReconnect() {
   if (!config.features.autoReconnect.enabled) return;
   if (reconnectTimeout) return;
 
-  console.log(`🔄 Reconnecting in ${config.features.autoReconnect.delay / 1000} seconds...`);
+  console.log(`🔄 Reconnecting in ${config.features.autoReconnect.delay / 5000} seconds...`);
   reconnectTimeout = setTimeout(() => {
     reconnectTimeout = null;
     createBot();
